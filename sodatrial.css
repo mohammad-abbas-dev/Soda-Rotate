@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Karantina:wght@300;400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Poppins;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  background-image: url(bg.jpg), linear-gradient(white, white);
+  background-size: cover;
+  inset: 0;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100vw;
+  z-index: -1;
+  margin: 0;
+  background-blend-mode: multiply;
+  opacity: 0.3;
+}
+
+body {
+  position: relative;
+  overflow: hidden;
+}
+
+header {
+  margin-top: 0rem;
+  position: relative;
+}
+
+.head {
+  right: 30%;
+  position: absolute;
+  top: 2.2rem;
+  text-align: justify;
+  font-size: 0.5rem;
+  transform: scaleX(1.5);
+  line-height: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+h3 {
+  font-size: 2rem;
+  transform: scaleY(1.5);
+  padding-bottom: 1rem;
+}
+
+h1 {
+  margin-top: 1rem;
+  display: inline-block;
+  position: absolute;
+  right: 50%;
+  font-size: 5rem;
+  height: 20vh;
+  transform: scaleY(2);
+}
+
+h1 img {
+  position: absolute;
+  right: 50%;
+  top: 6rem;
+  line-height: 6rem;
+  font-size: 5rem;
+  width: 200px;
+  height: 30px;
+}
+
+main {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+}
+
+.plate img {
+  position: absolute;
+  bottom: 0;
+  right: 50vw;
+  left: 35vw;
+  top: 37vw;
+  width: 25vw;
+  transition: 0.7s;
+}
+
+.spike img {
+  width: 35vw;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  left: 0px;
+  top: 42.5vh;
+}
+
+.vert img {
+  position: absolute;
+  display: block;
+
+  transform: rotateZ(-30deg) translate(4rem, 2rem);
+  height: 55vw;
+  transition: 0.7s;
+  inset: auto 10rem auto auto;
+}
+
+.back {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: 0.7s;
+  
+}
+
+.product {
+  position: absolute;
+  display: block;
+  height: 410px;
+  width: 300px;
+  left: 35vw;
+  top: 28vh;
+
+  z-index: 2;
+}
+:root {
+  --left: 0px;
+  --bg: url(bg.png);
+}
+.soda {
+  transform: translate(8rem, 6.8rem);
+
+  background: url(bg.png) var(--left),
+   url(mockup.png);
+  background-blend-mode: multiply;
+  background-size: 200% 100%, 110% 100%;
+  width: 150px;
+  aspect-ratio: 2/4;
+  background-repeat: repeat;
+  mask-image: url(mockup.png);
+  mask-size: auto 100%;
+  mask-repeat: no-repeat;
+  transition: 0.7s;
+}
+
+.soda:hover {
+  --left: 600px;
+  transform: translate(8rem, -2rem);
+  background: url(bg2.png) var(--left), url(mockup.png);
+
+  background-blend-mode: multiply;
+  background-size: 180% 100%, 110% 100%;
+  width: 150px;
+  aspect-ratio: 2/4;
+  background-repeat: repeat;
+  mask-image: url(mockup.png);
+  mask-size: auto 100%;
+  mask-repeat: no-repeat;
+  transition: 0.7s;
+}
